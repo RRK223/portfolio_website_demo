@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .cv-btn {
+            display: inline-block;
+            background: #0078ff;
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        .cv-btn:hover {
+            background: #005fcc;
+        }
+
+        .project {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ranjan Raj Khatiwada</h1>
+    <p>IT Support Specialist | Network Enginner  | System Administrator</p>
+	
+	 <!-- PROFILE IMAGE -->
+    <img id="profilePic" class="profile-img" src="" alt="My Photo">
+
+    <br>
+	
+    <a class="cv-btn" href="Ranjan_CV.pdf" download>Download CV</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        A tech enthussat eager to learn new tech and harness the skills. 
+        I have worked basically as an IT support Specialist and Netwok support Engineer.Skills on Windows Server, Linux, Windows OS, Mac OS,configuring router switch and survilance devices.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Project One</h3>
+        <p>Full harwadre setup of new offices like printer , router , switch and firewall as well as On preise server.</p>
+    </div>
+
+    <div class="project">
+        <h3>Project Two</h3>
+        <p>Worked as an Network Support Engineer for New OLT and fibre installation.</p>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: Khatiwadaranjan45@gmail.com</p>
+</section>
+<script>
+    /* -----------------------------------------------------
+       1️⃣ Function to load your default profile picture
+    ------------------------------------------------------*/
+    function loadProfileImage() {
+        // Replace "myphoto.jpg" with your image file name
+        document.getElementById("profilePic").src = "myphoto.jpg";
+    }
+
+    /* -----------------------------------------------------
+       2️⃣ Function to preview a new uploaded image
+    ------------------------------------------------------*/
+    function previewImage(event) {
+        const file = event.target.files[0];
+        if (file) {
+            const imageURL = URL.createObjectURL(file);
+            document.getElementById("profilePic").src = imageURL;
+        }
+    }
+
+    // Load your image when the page starts
+    loadProfileImage();
+</script>
+
+
+</body>
+</html
